@@ -1,0 +1,15 @@
+DerivedData*/
+.build/
+*.xcresult
+xcuserdata/
+*.xcuserstate
+.DS_Store
+*.sqlite
+*.sqlite-*
+*.inspectbackup
+*.p12
+*.mobileprovision
+*.key
+*.pem
+.env
+.env.*

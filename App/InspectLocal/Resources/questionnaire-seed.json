@@ -1,0 +1,303 @@
+{
+  "formatVersion": 1,
+  "questions": [
+    {
+      "id": "employee_mode",
+      "title": "На линии и кассе обслуживал один кассир кафе или разные?",
+      "kind": "employees",
+      "isRequired": true,
+      "options": [
+        {
+          "id": "one",
+          "label": "Один сотрудник",
+          "reportText": "Один сотрудник"
+        },
+        {
+          "id": "two",
+          "label": "Два сотрудника",
+          "reportText": "Два сотрудника"
+        }
+      ],
+      "reportPrefix": "",
+      "employeeDescriptions": [
+        {
+          "id": "name",
+          "label": "Указать имя",
+          "reportText": null
+        },
+        {
+          "id": "girl_unreadable",
+          "label": "Девушка — бейдж не удалось прочитать",
+          "reportText": "Девушка(бейдж не смог прочитать)",
+          "gender": "female"
+        },
+        {
+          "id": "boy_unreadable",
+          "label": "Парень — бейдж не удалось прочитать",
+          "reportText": "Парень(бейдж не смог прочитать)",
+          "gender": "male"
+        },
+        {
+          "id": "girl_no_badge",
+          "label": "Девушка без бейджа",
+          "reportText": "Девушка без бейджа",
+          "gender": "female"
+        },
+        {
+          "id": "boy_no_badge",
+          "label": "Парень без бейджа",
+          "reportText": "Парень без бейджа",
+          "gender": "male"
+        },
+        {
+          "id": "woman_unreadable",
+          "label": "Женщина — бейдж не удалось прочитать",
+          "reportText": "Женщина(бейдж не смог прочитать)",
+          "gender": "female"
+        },
+        {
+          "id": "man_unreadable",
+          "label": "Мужчина — бейдж не удалось прочитать",
+          "reportText": "Мужчина(бейдж не смог прочитать)",
+          "gender": "male"
+        }
+      ],
+      "reportRole": "employees",
+      "reportOrder": 0
+    },
+    {
+      "id": "line_greeting",
+      "title": "На линии поздоровались?",
+      "kind": "single",
+      "isRequired": true,
+      "options": [
+        {
+          "id": "yes",
+          "label": "Да",
+          "reportText": "на линии есть приветствие"
+        },
+        {
+          "id": "no",
+          "label": "Нет",
+          "reportText": "на линии нет приветствия"
+        }
+      ],
+      "reportPrefix": "",
+      "reportRole": "greeting",
+      "reportOrder": 10
+    },
+    {
+      "id": "line_offers",
+      "title": "Что дополнительно предложили на линии?",
+      "kind": "multiple",
+      "isRequired": true,
+      "options": [],
+      "reportPrefix": "",
+      "sharedChoicesID": "offers",
+      "reportRole": "line_offers",
+      "reportOrder": 40,
+      "reportPrefixFemale": "предложила на линии: ",
+      "reportPrefixMale": "предложил на линии: ",
+      "reportEmptyPrefix": "на линии "
+    },
+    {
+      "id": "checkout_offers",
+      "title": "Что дополнительно предложили на кассе?",
+      "kind": "multiple",
+      "isRequired": true,
+      "options": [],
+      "reportPrefix": "",
+      "sharedChoicesID": "offers",
+      "reportRole": "checkout_offers",
+      "reportOrder": 41,
+      "reportPrefixFemale": "предложила на кассе: ",
+      "reportPrefixMale": "предложил на кассе: ",
+      "reportEmptyPrefix": "на кассе "
+    },
+    {
+      "id": "app_asked",
+      "title": "Сотрудник спросил о приложении?",
+      "kind": "single",
+      "isRequired": true,
+      "options": [
+        {
+          "id": "yes",
+          "label": "Да",
+          "reportText": "Да",
+          "reportTextFemale": "приложение спросила",
+          "reportTextMale": "приложение спросил"
+        },
+        {
+          "id": "no",
+          "label": "Нет",
+          "reportText": "Нет",
+          "reportTextFemale": "приложение не спросила",
+          "reportTextMale": "приложение не спросил"
+        }
+      ],
+      "reportPrefix": "",
+      "reportRole": "checkout",
+      "reportOrder": 20
+    },
+    {
+      "id": "app_download_offer",
+      "title": "Предложил скачать приложение?",
+      "kind": "single",
+      "isRequired": true,
+      "options": [
+        {
+          "id": "download_points",
+          "label": "Скачать и накапливать баллы",
+          "reportText": "Скачать и накапливать баллы",
+          "reportTextFemale": "предложила скачать и накапливать баллы",
+          "reportTextMale": "предложил скачать и накапливать баллы"
+        },
+        {
+          "id": "download",
+          "label": "Только скачать",
+          "reportText": "Только скачать",
+          "reportTextFemale": "предложила скачать",
+          "reportTextMale": "предложил скачать"
+        },
+        {
+          "id": "no",
+          "label": "Скачать не предложили",
+          "reportText": "Скачать не предложили",
+          "reportTextFemale": "скачать не предложила",
+          "reportTextMale": "скачать не предложил"
+        }
+      ],
+      "reportPrefix": "",
+      "visibleWhen": {
+        "questionID": "app_asked",
+        "optionID": "yes"
+      },
+      "reportRole": "checkout",
+      "reportOrder": 30
+    },
+    {
+      "id": "discount_mentioned",
+      "title": "Информация о скидке",
+      "kind": "single",
+      "isRequired": true,
+      "options": [
+        {
+          "id": "yes",
+          "label": "Сказали про скидку",
+          "reportText": "Сказали про скидку",
+          "reportTextFemale": "про скидку сказала",
+          "reportTextMale": "про скидку сказал"
+        },
+        {
+          "id": "no",
+          "label": "Не сказали про скидку",
+          "reportText": "Не сказали про скидку",
+          "reportTextFemale": "про скидку не сказала",
+          "reportTextMale": "про скидку не сказал"
+        },
+        {
+          "id": "omit",
+          "label": "Не включать в отчёт",
+          "reportText": "",
+          "reportTextFemale": "",
+          "reportTextMale": "",
+          "omitsReport": true
+        }
+      ],
+      "reportPrefix": "",
+      "reportRole": "checkout",
+      "reportOrder": 50
+    },
+    {
+      "id": "inspection_time",
+      "title": "Время проверки",
+      "kind": "time",
+      "isRequired": true,
+      "options": [],
+      "reportPrefix": "",
+      "reportRole": "time",
+      "reportOrder": 60
+    }
+  ],
+  "sharedChoices": [
+    {
+      "id": "offers",
+      "options": [
+        {
+          "id": "tea",
+          "label": "чай",
+          "reportText": "чай"
+        },
+        {
+          "id": "coffee",
+          "label": "кофе",
+          "reportText": "кофе"
+        },
+        {
+          "id": "mors",
+          "label": "морс",
+          "reportText": "морс"
+        },
+        {
+          "id": "lemonade",
+          "label": "лимонад",
+          "reportText": "лимонад"
+        },
+        {
+          "id": "smoothie",
+          "label": "смузи",
+          "reportText": "смузи"
+        },
+        {
+          "id": "lasagna",
+          "label": "лазанья",
+          "reportText": "лазанью"
+        },
+        {
+          "id": "almond_croissant",
+          "label": "миндальный круассан",
+          "reportText": "миндальный круассан"
+        },
+        {
+          "id": "caesar",
+          "label": "салат «Цезарь»",
+          "reportText": "салат «Цезарь»"
+        },
+        {
+          "id": "coffee_combo",
+          "label": "комбо с кофе",
+          "reportText": "комбо с кофе"
+        },
+        {
+          "id": "poppy_bun",
+          "label": "булку много мака",
+          "reportText": "булку много мака"
+        },
+        {
+          "id": "croissant",
+          "label": "круассан",
+          "reportText": "круассан"
+        },
+        {
+          "id": "tiramisu",
+          "label": "тирамису",
+          "reportText": "тирамису"
+        },
+        {
+          "id": "none",
+          "label": "Ничего",
+          "reportText": "дополнительных предложений нет",
+          "isExclusive": true,
+          "reportTextFemale": "ничего дополнительно не предложила",
+          "reportTextMale": "ничего дополнительно не предложил"
+        },
+        {
+          "id": "other",
+          "label": "Другое",
+          "reportText": null,
+          "requiresCustomText": true
+        }
+      ]
+    }
+  ]
+}
